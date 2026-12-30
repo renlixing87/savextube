@@ -12,7 +12,7 @@ PySocks==1.7.1
 telethon==1.34.0
 urllib3
 flask==3.0.2
-gallery-dl==1.29.7
+gallery-dl==1.32.23
 playwright>=1.40.0
 httpx>=0.25.0
 docker
